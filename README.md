@@ -34,7 +34,7 @@ Aplicación web full stack para la gestión de un videoclub online desarrollada 
 ## Guía de instalación y despliegue en local
 
 ### Requisitos previos
-* **Java 21** · **Node.js y npm** · **Git**
+* **Java 21** · **Node.js y npm**
 * Acceso a **MongoDB Atlas** y claves de **TMDB / reCAPTCHA**
 
 ### Pasos para arrancar la aplicación
