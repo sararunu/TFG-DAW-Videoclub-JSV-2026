@@ -4,7 +4,7 @@
 
 Aplicación web full stack para la gestión de un videoclub online desarrollada como Proyecto Final de Grado en **Desarrollo de Aplicaciones Web (DAW)** (Curso 2025-2026) en el IES Alonso de Avellaneda.
 
-**Equipo de desarrollo:** [Julián Francisco García Sogo](https://github.com/sogo4-hub) · [Víctor Yuste González](https://github.com/neonratz) · [Sara Ruiz Núñez](https://github.com/sararunu)
+**Equipo de desarrollo:** [Julián Francisco García Sogo](https://github.com/sogo4-hub) · [Víctor Yuste González](https://github.com/neonratz) · [Sara Ruiz Núñez (yo)](https://github.com/sararunu)
 
 ---
 
