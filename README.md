@@ -41,11 +41,9 @@ Aplicación web full stack para la gestión de un videoclub online desarrollada 
 
 1. **Abrir desde la raíz y configurar `.env`:**  
    Abre el proyecto completo en la misma ventana de tu IDE desde la **carpeta raíz** (de lo contrario habría que ajustar las rutas relativas `./backend` en `application.properties`) y añade el archivo `.env` con las variables de entorno en la raíz.
-   <br><img width="300" height="auto" alt="Configuración raíz y .env" src="https://github.com" />
 
 2. **Arrancar el Backend (Spring Boot):**  
    Ejecuta la aplicación principal de Spring Boot desde la **raíz del proyecto** (no desde la subcarpeta `/backend`).
-   <br><img width="500" height="auto" alt="Arranque Backend" src="https://github.com" />
 
 3. **Arrancar el servidor de Chat en tiempo real (Node.js):**  
    Abre una terminal en `/chat-server` y ejecuta el servidor (accesible desde el enlace del *Home* en la web):
@@ -54,8 +52,7 @@ Aplicación web full stack para la gestión de un videoclub online desarrollada 
    npm install
    npm run dev
    ```
-   <img width="780" height="102" alt="Arranque Chat Server" src="https://github.com" />
-
+   
 4. **Arrancar el Frontend (React + Vite):**  
    Abre otra terminal en la carpeta del cliente, instala las dependencias y levanta el entorno de desarrollo:
    ```bash
@@ -63,7 +60,6 @@ Aplicación web full stack para la gestión de un videoclub online desarrollada 
    npm install
    npm run dev
    ```
-   <img width="600" height="auto" alt="Arranque Frontend" src="https://github.com" />
 
 ---
 
